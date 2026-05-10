@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="doublyLinkedList/doublyList.csproj" />
+  <Project Path="doublyList.Console/doublyList.Console.csproj" />
+</Solution>
