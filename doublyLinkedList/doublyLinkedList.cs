@@ -50,14 +50,14 @@ public class doublyLinkedList<T>
 
     public void InsertOrdered(T data)
     {
-        // Lista vacía
+        
         if (_head == null)
         {
             InsertAtBeginning(data);
             return;
         }
 
-        // Insertar al inicio
+        
         if (Comparer<T>.Default.Compare(data, _head.Data!) < 0)
         {
             InsertAtBeginning(data);
@@ -72,7 +72,7 @@ public class doublyLinkedList<T>
             current = current.Next;
         }
 
-        // Insertar al final
+        
         if (current.Next == null)
         {
             InsertAtEnding(data);
@@ -152,7 +152,7 @@ public class doublyLinkedList<T>
         {
             if (current.Data!.Equals(data))
             {
-                // cabeza
+                
                 if (current == _head)
                 {
                     _head = _head.Next;
@@ -163,7 +163,7 @@ public class doublyLinkedList<T>
                     }
                 }
 
-                // cola
+                
                 else if (current == _tail)
                 {
                     _tail = _tail.Previous;
@@ -174,7 +174,7 @@ public class doublyLinkedList<T>
                     }
                 }
 
-                // medio
+                
                 else
                 {
                     current.Previous!.Next = current.Next;
@@ -227,7 +227,7 @@ public class doublyLinkedList<T>
 
         int max = 0;
 
-        // Buscar frecuencia máxima
+        
         while (current != null)
         {
             int count = 0;
@@ -293,7 +293,7 @@ public class doublyLinkedList<T>
 
         while (current != null)
         {
-            // Evitar repetir
+            
             if (!printed.Contains(current.Data!))
             {
                 int count = 0;
